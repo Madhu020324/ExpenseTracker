@@ -1,0 +1,5 @@
+﻿
+> expense-tracker@0.0.0 build
+> tsc -b && vite build
+
+src/features/dashboard/components/IncomeInput.tsx(22,55): error TS2353: Object literal may only specify known properties, and 'amount' does not exist in type 'Expense[] | ExpenseState | { month: string; expense: Expense; } | { month: string; expense: Expense; } | { month: string; expenseId: string; } | { month: string; income: number; } | Partial<...> | { ...; }'.
